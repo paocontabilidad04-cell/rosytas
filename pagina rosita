@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RosyTasks ✿</title>
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial';
+    background: linear-gradient(180deg, #ffe4f2, #ffd9fa);
+  }
+
+  h1 {
+    text-align: center;
+    margin-top: 40px;
+    color: #ff62b8;
+    font-size: 2.4rem;
+  }
+
+  p {
+    text-align: center;
+    color: #444;
+  }
+
+  /* Pantalla de bloqueo */
+  #lockScreen {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: linear-gradient(180deg, #ffecf7, #ffe1fa);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999;
+  }
+
+  #unlockPass {
+    padding: 12px;
+    border-radius: 12px;
+    border: 1px solid #aaa;
+    width: 200px;
+    font-size: 1rem;
+  }
+
+  #unlockBtn {
+    margin-top: 15px;
+    padding: 10px 20px;
+    border-radius: 12px;
+    border: none;
+    background: #ffb7dd;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+
+  /* Barra estilo iPhone */
+  .ios-bottom-menu {
+    position: fixed;
+    bottom: 0; left: 0;
+    width: 100%; height: 70px;
+    background: rgba(255,255,255,0.75);
+    backdrop-filter: blur(20px);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    border-top: 1px solid #ddd;
+  }
+
+  .ios-bottom-menu button {
+    background: none;
+    border: none;
+    font-size: 1.4rem;
+    cursor: pointer;
+  }
+
+</style>
+
+</head>
+<body>
+
+<div id="lockScreen">
+  <h1>RosyTasks ✿</h1>
+  <input id="unlockPass" type="password" placeholder="Contraseña">
+  <button id="unlockBtn" onclick="unlockApp()">Entrar</button>
+</div>
+
+<h1>Bienvenida a RosyTasks ✿</h1>
+<p>Tu app aesthetic funciona correctamente 💗</p>
+
+<!-- Menú inferior estilo iPhone -->
+<div class="ios-bottom-menu">
+  <button>🏠</button>
+  <button>🗒️</button>
+  <button>📅</button>
+  <button>⭐</button>
+</div>
+
+<script>
+function unlockApp() {
+  const pass = document.getElementById("unlockPass").value;
+  if (pass === "20112005") {
+    document.getElementById("lockScreen").style.display = "none";
+  } else {
+    alert("Contraseña incorrecta 💗");
+  }
+}
+</script>
+
+</body>
+</html>  
